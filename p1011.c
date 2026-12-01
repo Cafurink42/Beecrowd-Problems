@@ -8,10 +8,12 @@
 
 
 #define pi 3.14159
+#define fr (4.0/3.0)
+
 int main(){
 	double d;
 	scanf("%lf", &d);
-	double fr = (double) 4/3;
+ 	//double fr = (double) 4/3;
 	double r3 = (pow(d,3));	
 	double resultado = fr*pi*r3;
 	printf("VOLUME = %.3lf\n", resultado);
