@@ -7,10 +7,8 @@
 //between two integers is another integer
 
 
-
+#define pi 3.14159
 int main(){
-       
-        double pi = 3.14159;
 	double d;
 	scanf("%lf", &d);
 	double fr = (double) 4/3;
