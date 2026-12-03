@@ -12,9 +12,15 @@
 //the two point and the value. The value calculated must be presented with 3 digits after the decimal point.
 
 
+#define pi 3.14159
+
 int main(){
-
-
+	double a;
+	double b;
+	double c;
+	scanf("%lf", &a);
+	scanf("%lf", &b);
+	scanf("%lf", &c);
 
 	return 0;
 }
