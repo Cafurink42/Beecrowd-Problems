@@ -19,7 +19,6 @@ digits after decimal point, followed by the messagem "km/l".
 
 */
 
-
 int main(){
 
 
